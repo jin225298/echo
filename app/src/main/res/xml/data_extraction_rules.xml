@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Android 12+ 数据提取规则（ADB backup / D2D transfer） -->
+<data-extraction-rules>
+    <cloud-backup>
+        <exclude domain="database" path="signinput_encrypted.db" />
+        <exclude domain="sharedpref" path="security_prefs.xml" />
+    </cloud-backup>
+    <device-transfer>
+        <exclude domain="database" path="signinput_encrypted.db" />
+    </device-transfer>
+</data-extraction-rules>

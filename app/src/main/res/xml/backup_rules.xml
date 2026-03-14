@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Android 12+ 备份规则
+    排除加密数据库和密钥，防止备份到云端带来安全风险
+-->
+<full-backup-content>
+    <!-- 排除 SQLCipher 加密数据库 -->
+    <exclude domain="database" path="signinput_encrypted.db" />
+    <exclude domain="database" path="signinput_encrypted.db-shm" />
+    <exclude domain="database" path="signinput_encrypted.db-wal" />
+    <!-- 排除加密相关的 SharedPreferences -->
+    <exclude domain="sharedpref" path="security_prefs.xml" />
+</full-backup-content>

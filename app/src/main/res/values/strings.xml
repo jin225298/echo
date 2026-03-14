@@ -1,0 +1,39 @@
+<resources>
+    <string name="app_name">手语输入</string>
+    <string name="ime_name">手语输入法</string>
+    <string name="settings_title">手语输入设置</string>
+    <string name="subtype_zh_cn">中文（简体）</string>
+
+    <!-- 键盘 UI -->
+    <string name="key_delete">删除</string>
+    <string name="key_space">空格</string>
+    <string name="key_enter">确认</string>
+    <string name="key_switch_mode">切换模式</string>
+    <string name="key_voice_input">长按语音输入</string>
+
+    <!-- 预览栏 -->
+    <string name="preview_original">原文：%1$s</string>
+    <string name="preview_optimized">优化为：%1$s</string>
+    <string name="preview_loading">正在优化…</string>
+    <string name="preview_error">优化暂时不可用，已使用原文</string>
+    <string name="preview_offline">离线模式</string>
+
+    <!-- 模式切换 -->
+    <string name="mode_sign">智能语序</string>
+    <string name="mode_normal">标准模式</string>
+
+    <!-- 语音 -->
+    <string name="voice_recording">正在录音…</string>
+    <string name="voice_processing">识别中…</string>
+    <string name="voice_error_permission">需要录音权限才能使用语音输入</string>
+    <string name="voice_error_network">网络中断，请重新录音</string>
+    <string name="voice_timeout">会话超时，请重新录音</string>
+
+    <!-- 错误提示 -->
+    <string name="error_optimize_timeout">优化超时，已使用原文</string>
+    <string name="error_cert_pinning_fallback">安全验证降级，请更新应用</string>
+    <string name="error_update_required">请更新应用到最新版本</string>
+
+    <!-- 离线队列 -->
+    <string name="offline_queue_reminder">有 %1$d 条内容等待同步</string>
+</resources>
